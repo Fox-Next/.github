@@ -28,7 +28,7 @@
 
 ## تماس و راه‌های ارتباطی رسمی `Fox Next`
 
-- **وب‌سایت رسمی:** https://foxnext.net/fa/ · **پلتفرم اتوماسیون کنترل:** https://foxnext.online/fa/
+- **وب‌سایت رسمی:** https://foxnext.net/fa/ · **پلتفرم اتوماسیون کنترل (ACFN) :** https://foxnext.online/fa/
 - **صفحه تماس:** https://foxnext.net/fa/contact.html · **درباره ما:** https://foxnext.net/fa/about.html
 - **ایمیل‌های پشتیبانی:** `support@foxnext.net` · `support.foxnext@gmail.com`
 - **تلگرام:** گروه https://t.me/Fox_next · پشتیبانی https://t.me/HiFoxnext · ربات پشتیبانی https://t.me/BlackFox_Agent_Bot
