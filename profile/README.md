@@ -10,7 +10,7 @@
 
 ## Flagship & Commercial Software Portfolio
 
-- **[Automation Control](https://foxnext.online/)** ([GitHub](https://github.com/Fox-Next/Automation-Control) · [Plans & Pricing](https://foxnext.online/en/plans.html) · [Downloads](https://foxnext.online/en/download.html)) — Unified 8-Agent AI Automation, Content Studio, and Official-API Social Media Operations Platform across Cloud Web/Mobile, Unified Windows Desktop App, and Linux VPS (available in Permanent Free Starter `$0`, Cloud SaaS `$5 / $12 / $19`, and Unified Self-Hosted Lifetime `$49`).
+- **[Automation Control (ACFN)](https://foxnext.online/)** ([GitHub](https://github.com/Fox-Next/Automation-Control) · [Plans & Pricing](https://foxnext.online/en/plans.html) · [Downloads](https://foxnext.online/en/download.html)) — Unified 8-Agent AI Automation, Content Studio, and Official-API Social Media Operations Platform across Cloud Web/Mobile, Unified Windows Desktop App, and Linux VPS (available in Permanent Free Starter `$0`, Cloud SaaS `$5 / $12 / $19`, and Unified Self-Hosted Lifetime `$49`).
 - **[VPS to VPN](https://foxnext.net/en/vps-to-vpn.html)** ([Docs](https://github.com/Fox-Next/VPS-to-VPN) · [Downloads](https://foxnext.net/en/download.html)) — Windows & Android SSH-based 3X-UI Sanaei server deployment, multi-server mesh/tunnels, Cloudflare/Arvan CDN setup, diagnostics, and Fox Next AI automation. *(Server infrastructure administration software — Fox Next does NOT sell or provide VPN accounts or proxy subscriptions.)*
 - **[Wallet Recovery](https://foxnext.net/en/wallet-recovery.html)** ([Comparison](https://foxnext.net/en/wallet-recovery-comparison.html) · [Downloads](https://foxnext.net/en/download.html)) — Windows & Android 100% offline BIP-39/BIP-44 local self-recovery utility for rightful wallet owners missing partial seed phrase words.
 
@@ -46,7 +46,7 @@
 > وب‌سایت شرکت مادر: **[foxnext.net/fa](https://foxnext.net/fa/)** · پورتال اختصاصی پلتفرم اتوماسیون کنترل: **[foxnext.online/fa](https://foxnext.online/fa/)**
 
 ### محصولات تجاری و پرچم‌دار
-- **[Automation Control](https://foxnext.online/fa/)** ([مخزن گیت‌هاب](https://github.com/Fox-Next/Automation-Control) · [مقایسه پلن‌ها](https://foxnext.online/fa/plans.html) · [دانلود](https://foxnext.online/fa/download.html)) — پلتفرم اتوماسیون هوشمند با `۸` ایجنت خودمختار، استودیوی تولید محتوا و مدیریت شبکه‌های اجتماعی با `API` رسمی (پلن رایگان دائمی، اشتراک‌های ابری و لایسنس یکپارچه مادام‌العمر).
+- **[Automation Control (AFCN)](https://foxnext.online/fa/)** ([مخزن گیت‌هاب](https://github.com/Fox-Next/Automation-Control) · [مقایسه پلن‌ها](https://foxnext.online/fa/plans.html) · [دانلود](https://foxnext.online/fa/download.html)) — پلتفرم اتوماسیون هوشمند با `۸` ایجنت خودمختار، استودیوی تولید محتوا و مدیریت شبکه‌های اجتماعی با `API` رسمی (پلن رایگان دائمی، اشتراک‌های ابری و لایسنس یکپارچه مادام‌العمر).
 - **[VPS to VPN](https://foxnext.net/fa/vps-to-vpn.html)** ([مخزن گیت‌هاب](https://github.com/Fox-Next/VPS-to-VPN) · [دانلود](https://foxnext.net/fa/download.html)) — ابزار گرافیکی مدیریت زیرساخت سرورهای اوبونتو/دبیان و استقرار `3X-UI` روی ویندوز و اندروید.
 - **[Wallet Recovery](https://foxnext.net/fa/wallet-recovery.html)** ([صفحه محصول](https://foxnext.net/fa/wallet-recovery.html) · [دانلود](https://foxnext.net/fa/download.html)) — ابزار بازیابی کاملاً آفلاین عبارات `12` تا `24` کلمه‌ای کیف‌پول روی سیستم شخصی و اندروید.
 
