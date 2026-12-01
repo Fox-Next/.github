@@ -1,21 +1,21 @@
 # Fox Next — Official GitHub Organization Configuration
 
-**Fox Next** is an independent international software engineering company registered in Harju maakond, Estonia (Founder: Amir Najafzadeh).
+**Fox Next** is an independent international software engineering company registered in  Estonia (Founder: Amir Najafzadeh).
 
-- **Corporate Website:** https://foxnext.net/ (Persian: https://foxnext.net/fa/)
-- **Automation Control Portal:** https://foxnext.online/ (Persian: https://foxnext.online/fa/)
+- **Corporate Website:** https://foxnext.net/
+- **Automation Control (ACFN) Portal:** https://foxnext.online/ 
 - **Organization Profile:** [profile/README.md](./profile/README.md)
 
 ## Verified Contact & Social Channels
 
 - **Emails:** `support@foxnext.net` · `support.foxnext@gmail.com`
-- **Contact Pages:** https://foxnext.net/en/contact.html · https://foxnext.net/fa/contact.html
-- **About & Ethics:** https://foxnext.net/en/about.html · https://foxnext.net/fa/about.html
+- **Contact Pages:** https://foxnext.net/en/contact.html 
+- **About & Ethics:** https://foxnext.net/en/about.html 
 - **Telegram Group:** https://t.me/Fox_next
 - **Telegram Support:** https://t.me/HiFoxnext
 - **Smart Support Bot:** https://t.me/BlackFox_Agent_Bot
 - **YouTube:** https://www.youtube.com/@Fox_next
-- **Instagram:** Global https://www.instagram.com/foxnext_en · Persian https://www.instagram.com/foxnext_fa
+- **Instagram:** Global https://www.instagram.com/foxnext_en 
 - **Facebook:** https://www.facebook.com/FoxNext.online/
 - **LinkedIn:** https://www.linkedin.com/in/fox-next-037758437/
 - **Trustpilot:** https://www.trustpilot.com/review/foxnext.net
