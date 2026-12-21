@@ -1,6 +1,6 @@
 # Fox Next
 
-**Fox Next** is an independent international software engineering company registered as a sole proprietorship . We engineer commercial and open-source software across **desktop (Windows)**, **mobile (Android)**, **cloud AI orchestration**, and **Linux server utilities**, and accept **custom software development** orders strictly for lawful, compliant commercial and enterprise applications.
+**Fox Next** is an independent, international company in the field of software engineering. We engineer commercial and open-source software across **desktop (Windows)**, **mobile (Android)**, **cloud AI orchestration**, and **Linux server utilities**, and accept **custom software development** orders strictly for lawful, compliant commercial and enterprise applications.
 
 > Official Corporate Portal: **[foxnext.net](https://foxnext.net/)** · Automation Control Portal: **[foxnext.online](https://foxnext.online/)**
 >
